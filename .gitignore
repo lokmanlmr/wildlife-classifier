@@ -1,0 +1,68 @@
+@"
+# Large compressed data files
+RES/
+*.tar.gz
+*.tar
+*.zip
+
+# Image files and folders
+data/train/
+data/test/
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+
+# Model files (optional - keep commented if you want to include them)
+# *.h5
+# *.hdf5
+# *.pkl
+# *.pth
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# CSV files (optional - comment out if you want to include predictions)
+# final_submission_*.csv
+"@ | Out-File -FilePath .gitignore -Encoding UTF8
