@@ -1,7 +1,7 @@
 @"
 # Large compressed data files
 RES/
-*.tar.gz
+*.gz
 *.tar
 *.zip
 

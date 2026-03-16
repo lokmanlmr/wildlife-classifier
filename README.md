@@ -16,6 +16,23 @@ A deep learning project for classifying wildlife animal images into 6 species us
 - Otter
 - Wolf
 
+## Installation
+
+### Prerequisites
+- Python 3.9+
+- pip or conda package manager
+
+### Using pip
+```bash
+pip install -r requirements.txt
+```
+
+### Using conda
+```bash
+conda env create -f environment.yml
+conda activate wildlife-classifier
+```
+
 ## Quick Start
 1. Organize images: `python sort_images.py`
 2. Train model: `python train_model.py`
